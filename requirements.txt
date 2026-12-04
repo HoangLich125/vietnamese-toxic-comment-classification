@@ -1,0 +1,10 @@
+# Imported dependencies; historical package versions were not recorded.
+# This is not a verified environment lock. google.colab is supplied by Colab.
+torch
+transformers
+accelerate
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
